@@ -1,0 +1,19 @@
+hide_download: true
+hide_download_original: null
+leftnav:
+- identifier: 526eca7a-718d-9ac5-db8f-a852987c376f
+  name: Syllabus
+  pageRef: /pages/syllabus
+  weight: 10
+- identifier: 3207b9ab-2152-e11d-4fcd-4be8f6175c4e
+  name: Readings
+  pageRef: /pages/readings
+  weight: 20
+- identifier: 242e8c32-52b7-bfe3-b8b0-7f59f3d0ec7d
+  name: Lecture Notes
+  pageRef: /pages/lecture-notes
+  weight: 30
+- identifier: aca09a27-6f0e-5769-27fd-2938968179d1
+  name: Assignments
+  pageRef: /pages/assignments
+  weight: 40
